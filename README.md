@@ -1,12 +1,17 @@
 
-Olá, eu sou Jefferson Torres! Sou **Desenvolvedor Back-End**, com foco em soluções robustas e escaláveis. Estou continuamente fazendo pequenos projetos com uma arquitetura forte, além de microsserviços, integrações e com o objetivo de construir uma expertise sólida.
+## 🚀 Tecnologias & Ferramentas
+![Kotlin](https://img.shields.io/badge/KOTLIN-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/SPRING_BOOT-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Android](https://img.shields.io/badge/ANDROID-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/JETPACK_COMPOSE-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 
+## 📌 Projetos em destaque
+### 🦺 [Entrega Fácil](https://github.com/jeffersontorrreis/entrega-facil-app)
+App Android para solicitação e entrega de EPI com validação facial.
+Kotlin · Jetpack Compose · MVVM · CameraX · ML Kit · TensorFlow Lite · Room
 
-## Tecnologias & Ferramentas
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
 ---
 
