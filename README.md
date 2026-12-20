@@ -15,32 +15,11 @@ Olá, eu sou Jefferson Torres! Sou **Desenvolvedor Back-End**, com foco em solu�
 
 ---
 
-## 🎯 Um Pouco de Código...
-
-```java
-import org.springframework.boot.SpringApplication;
-import org.springframework.boot.autoconfigure.SpringBootApplication;
-
-@SpringBootApplication
-public class Application {
-
-	public static void main(String[] args) {
-		
-        SpringApplication.run(Application.class, args);
-	}
-
-}
-
-```
-
-
-
 ## 📫 Contato
 
 <div align="center">
   
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jeffersontorreis@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jeffersontorreis)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://#)
 
 </div>
