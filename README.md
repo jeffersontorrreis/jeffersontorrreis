@@ -1,9 +1,4 @@
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Desenvolvedor+Back-End;Apaixonado+por+Tecnologia" alt="Typing SVG" />
-</div>
-
-
 Olá, eu sou Jefferson Torres! Sou **Desenvolvedor Back-End**, com foco em soluções robustas e escaláveis. Estou continuamente fazendo pequenos projetos com uma arquitetura forte, além de microsserviços, integrações e com o objetivo de construir uma expertise sólida.
 
 
